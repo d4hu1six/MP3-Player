@@ -1,0 +1,33 @@
+# D4 Music Player
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Tkinter](https://img.shields.io/badge/Tkinter-GUI-green)
+![Pygame](https://img.shields.io/badge/Pygame-Audio-orange)
+
+D4 Music Player is a sleek desktop music player built using Python. It features a graphical interface using Tkinter and audio playback with Pygame. Users can browse and add songs to a playlist, play, pause, stop, and navigate between tracks with next and previous buttons. The player displays the currently playing song and supports popular audio formats like MP3, WAV, and OGG.
+
+---
+
+## Features
+- Browse and add songs to the playlist
+- Play, Pause, Stop controls
+- Next / Previous track navigation
+- Display currently playing song
+- Supports MP3, WAV, OGG audio formats
+
+---
+
+## Installation
+
+1. Clone this repository:
+```bash
+git clone https://github.com/d4hu1six/d4-music-player.git
+
+
+cd d4-music-player
+
+-Install dependencies:
+
+pip install tkinter
+pip install pygame
+
